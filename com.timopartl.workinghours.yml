@@ -16,8 +16,8 @@ modules:
     build-commands: [cp -a . /app/]
     sources:
       - type: archive
-        url: https://apps.timopartl.com/linux/workinghours/WorkingHours-2.19.8-linux-x64.tar.xz
-        sha256: 943c8a34e7bb96cbeb1004545276ba4f4be4d9c6ddf06432b9dbc6daa723701a
+        url: https://apps.timopartl.com/linux/workinghours/WorkingHours-2.19.9-linux-x64.tar.xz
+        sha256: eb6d6398a3ba84f5a0eb9cf23901c066643c9296162822b33735a934ae661133
         only-arches: [x86_64]
         x-checker-data:
           type: json
@@ -26,8 +26,8 @@ modules:
           url-query: .archives.x86_64
           update-group: workinghours
       - type: archive
-        url: https://apps.timopartl.com/linux/workinghours/WorkingHours-2.19.8-linux-arm64.tar.xz
-        sha256: 26eebad339d00bca50f08b68f6112f65473b08af8711354648c55cbed450cc27
+        url: https://apps.timopartl.com/linux/workinghours/WorkingHours-2.19.9-linux-arm64.tar.xz
+        sha256: ca272bad00d44a1a95750c24e2e7990fac0e9bc556826c927653fc0a7124b4af
         only-arches: [aarch64]
         x-checker-data:
           type: json
