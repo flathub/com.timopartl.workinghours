@@ -13,7 +13,7 @@ finish-args:
 modules:
   - name: workinghours
     buildsystem: simple
-    build-commands: [cp -a bin lib share /app/]
+    build-commands: [cp -a . /app/]
     sources:
       - type: archive
         url: https://apps.timopartl.com/linux/workinghours/WorkingHours-2.19.9-linux-x64.tar.xz
